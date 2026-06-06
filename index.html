@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relume Kit — Rebuild</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="src/styles/style.css" />
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="container">
+      <nav class="navbar__inner" aria-label="Navegação principal">
+
+        <a href="/" class="navbar__logo" aria-label="Página inicial Relume">
+          <svg class="navbar__logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="32" height="32" rx="4" fill="#000" />
+            <path d="M8 22 L16 10 L24 22" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M11 18 H21" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          Relume
+        </a>
+
+        <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar-menu">
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+          <span class="navbar__toggle-bar"></span>
+        </button>
+
+        <div class="navbar__menu" id="navbar-menu">
+          <ul class="navbar__nav" role="list">
+            <li class="navbar__nav-item">
+              <a href="#" class="navbar__nav-link">
+                Produtos
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <ul class="navbar__dropdown" role="list">
+                <li><a href="#" class="navbar__dropdown-link">Componentes UI</a></li>
+                <li><a href="#" class="navbar__dropdown-link">Kits de Design</a></li>
+                <li><a href="#" class="navbar__dropdown-link">Templates</a></li>
+                <li><a href="#" class="navbar__dropdown-link">Ícones</a></li>
+              </ul>
+            </li>
+            <li class="navbar__nav-item">
+              <a href="#" class="navbar__nav-link">
+                Soluções
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <ul class="navbar__dropdown" role="list">
+                <li><a href="#" class="navbar__dropdown-link">Para Designers</a></li>
+                <li><a href="#" class="navbar__dropdown-link">Para Devs</a></li>
+                <li><a href="#" class="navbar__dropdown-link">Para Agências</a></li>
+              </ul>
+            </li>
+            <li class="navbar__nav-item"><a href="#" class="navbar__nav-link">Recursos</a></li>
+            <li class="navbar__nav-item"><a href="#" class="navbar__nav-link">Preços</a></li>
+            <li class="navbar__nav-item"><a href="#" class="navbar__nav-link">Blog</a></li>
+          </ul>
+
+          <div class="navbar__actions">
+            <a href="#" class="navbar__link-action">Entrar</a>
+            <a href="#" class="btn btn--primary">Começar grátis</a>
+          </div>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-header" aria-label="Apresentação principal">
+
+      <div class="hero-header__content">
+        <span class="hero-header__tag">Novidade · 2026</span>
+        <h1 class="hero-header__title">Crie interfaces incríveis com o Relume Kit</h1>
+        <p class="hero-header__description">
+          Mais de 1 000 componentes prontos para Figma e Webflow.
+          Acelere seu fluxo de design e entregue projetos de alto nível em menos tempo.
+        </p>
+        <div class="hero-header__actions">
+          <a href="#" class="btn btn--primary">Começar agora</a>
+          <a href="#" class="btn btn--secondary">Ver demonstração</a>
+        </div>
+      </div>
+
+      <figure class="hero-header__image-wrapper">
+        <img
+          class="hero-header__image"
+          src="src/assets/images/hero-image.jpg"
+          alt="Interface do Relume Kit aberta no Figma"
+          width="800"
+          height="640"
+        />
+        <aside class="hero-header__badge" aria-label="Estatística">
+          <span class="hero-header__badge-number">+12 k</span>
+          <span class="hero-header__badge-label">designers ativos</span>
+        </aside>
+      </figure>
+
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+
+    <section class="footer__newsletter" aria-label="Newsletter">
+      <div class="container">
+        <div class="footer__newsletter-inner">
+          <div class="footer__newsletter-copy">
+            <h2 class="footer__newsletter-title">Fique por dentro das novidades</h2>
+            <p class="footer__newsletter-sub">Receba atualizações, tutoriais e recursos exclusivos.</p>
+          </div>
+          <form class="footer__newsletter-form" aria-label="Formulário de newsletter">
+            <label for="email-newsletter" class="sr-only">Seu e-mail</label>
+            <input
+              class="footer__newsletter-input"
+              type="email"
+              id="email-newsletter"
+              name="email"
+              placeholder="seu@email.com"
+              required
+            />
+            <button type="submit" class="btn btn--white">Inscrever</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="footer__columns">
+
+        <div class="footer__col-brand">
+          <a href="/" class="footer__brand-logo" aria-label="Relume — início">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="4" fill="#fff"/>
+              <path d="M8 22 L16 10 L24 22" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M11 18 H21" stroke="#000" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            Relume
+          </a>
+          <p class="footer__brand-description">O maior kit de componentes para Figma e Webflow, usado por designers e agências em todo o mundo.</p>
+          <nav class="footer__social-links" aria-label="Redes sociais">
+            <a href="#" class="footer__social-link" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#111"/></svg>
+            </a>
+          </nav>
+        </div>
+
+        <nav aria-label="Produto">
+          <h3 class="footer__col-title">Produto</h3>
+          <ul class="footer__col-links" role="list">
+            <li><a href="#" class="footer__col-link">Componentes</a></li>
+            <li><a href="#" class="footer__col-link">Templates</a></li>
+            <li><a href="#" class="footer__col-link">Kits de design</a></li>
+            <li><a href="#" class="footer__col-link">Ícones</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Empresa">
+          <h3 class="footer__col-title">Empresa</h3>
+          <ul class="footer__col-links" role="list">
+            <li><a href="#" class="footer__col-link">Sobre nós</a></li>
+            <li><a href="#" class="footer__col-link">Blog</a></li>
+            <li><a href="#" class="footer__col-link">Carreiras</a></li>
+            <li><a href="#" class="footer__col-link">Contato</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Suporte">
+          <h3 class="footer__col-title">Suporte</h3>
+          <ul class="footer__col-links" role="list">
+            <li><a href="#" class="footer__col-link">Central de ajuda</a></li>
+            <li><a href="#" class="footer__col-link">Comunidade</a></li>
+            <li><a href="#" class="footer__col-link">Tutoriais</a></li>
+            <li><a href="#" class="footer__col-link">API</a></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Relume. Todos os direitos reservados.</p>
+        <nav class="footer__legal-links" aria-label="Links legais">
+          <a href="#" class="footer__legal-link">Privacidade</a>
+          <a href="#" class="footer__legal-link">Termos de uso</a>
+          <a href="#" class="footer__legal-link">Cookies</a>
+        </nav>
+      </div>
+    </div>
+
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.navbar__toggle');
+    const menu = document.querySelector('.navbar__menu');
+
+    toggle.addEventListener('click', function() {
+      var isOpen = menu.classList.toggle('navbar__menu--open');
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+
+</body>
+</html>
